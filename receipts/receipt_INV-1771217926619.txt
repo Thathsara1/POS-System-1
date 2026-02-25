@@ -1,0 +1,43 @@
+
+
+                    🏪
+              HARDWARE SHOP
+          Premium Hardware Store
+                Since 2020
+══════════════════════════════════════════
+          123 Main Street, City
+           Tel: (123) 456-7890
+           www.hardwareshop.com
+──────────────────────────────────────────
+Invoice: INV-1771217926619
+Date: 2026-02-16 10:28:46
+Cashier: Santhus
+Customer: Saman
+──────────────────────────────────────────
+Item                 Qty    Price
+──────────────────────────────────────────
+Dowels 1/2" (12pc)     5    24.95
+Circuit Breaker 20     1    12.99
+Adjustable Wrench      1    18.50
+Electrical Tape        1     2.49
+──────────────────────────────────────────
+Subtotal:                         58.93
+Discount:                          0.00
+══════════════════════════════════════════
+TOTAL:                            58.93
+══════════════════════════════════════════
+Payment: CASH
+Amount Paid: $100.00
+Change: $41.07
+══════════════════════════════════════════
+         THANK YOU FOR SHOPPING!
+                  ★★★★★
+          Please visit us again
+══════════════════════════════════════════
+      Goods sold are not returnable
+          without valid receipt
+══════════════════════════════════════════
+              1771217926619
+
+
+
